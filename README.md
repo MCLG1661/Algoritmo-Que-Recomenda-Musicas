@@ -12,6 +12,10 @@
 ![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
+## English overview
+
+An educational music recommendation project using Neo4j, Cypher, and Graph Data Science. It explores Jaccard similarity, Louvain communities, PageRank, and shortest paths. The hybrid ranking combines shared listening signals, followed artists, and PageRank.
+
 ---
 
 ## 📌 Sobre o Projeto
