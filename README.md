@@ -10,7 +10,7 @@
 ![Louvain](https://img.shields.io/badge/Algorithm-Louvain-green)
 ![Jaccard](https://img.shields.io/badge/Similarity-Jaccard-blue)
 ![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
