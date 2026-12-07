@@ -2,15 +2,15 @@
 
 > Sistema de recomendação musical baseado em grafos, utilizando **Neo4j, Cypher e Graph Data Science** para explorar similaridade, comunidades, centralidade e conexões entre usuários e músicas.
 
-![Neo4j](https://img.shields.io/badge/Neo4j-Graph%20Database-4581C3?logo=neo4j&logoColor=white)
-![Cypher](https://img.shields.io/badge/Cypher-Query%20Language-018BFF)
-![Graph Data Science](https://img.shields.io/badge/Neo4j-Graph%20Data%20Science-008CC1)
-![Recommendation System](https://img.shields.io/badge/ML-Recommendation%20System-8A2BE2)
-![PageRank](https://img.shields.io/badge/Algorithm-PageRank-orange)
-![Louvain](https://img.shields.io/badge/Algorithm-Louvain-green)
-![Jaccard](https://img.shields.io/badge/Similarity-Jaccard-blue)
-![DIO](https://img.shields.io/badge/DIO-Neo4j%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Neo4j](docs/badges/badge-0b34a2b09a13642d70d7.svg)
+![Cypher](docs/badges/badge-5e3a12ef11f255ead0a3.svg)
+![Graph Data Science](docs/badges/badge-99aeca0000b800d5c097.svg)
+![Recommendation System](docs/badges/badge-422cb452088636d5ee11.svg)
+![PageRank](docs/badges/badge-cb1ce0fe9b621769a4c1.svg)
+![Louvain](docs/badges/badge-7c349dc844cd2aaf6da8.svg)
+![Jaccard](docs/badges/badge-b475a1520114d7c4f383.svg)
+![DIO](docs/badges/badge-edecbea5c276617a6324.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
